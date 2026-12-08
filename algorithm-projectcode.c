@@ -1,11 +1,11 @@
 /* 플레이리스트 셔플 3가지 방식 비교 (단일 파일)
  *
- * 빌드:  gcc -O2 -Wall -Wextra -std=c11 -o bench algorithm-projectcode.c -lm
- * 실행:  ./bench            demo + perm 실행
- *        ./bench demo       곡 8개로 세 방식의 출력 확인
- *        ./bench perm       Fisher-Yates 순열 균등성 검정 (n=4, 카이제곱)
- *        ./bench quality    균등성 / 재등장 간격 (CSV)
- *        ./bench time       실행 시간 (CSV, n=100000 까지 약 10초 이상 걸림)
+ * 빌드:  cc -std=c17 -O2 -o algorithm-projectcode.out algorithm-projectcode.c
+ * 실행:  ./algorithm-projectcode.out            demo + perm 실행
+ *        ./algorithm-projectcode.out demo       곡 8개로 세 방식의 출력 확인
+ *        ./algorithm-projectcode.out perm       Fisher-Yates 순열 균등성 검정 (n=4, 카이제곱)
+ *        ./algorithm-projectcode.out quality    균등성 / 재등장 간격 (CSV, 몇 초)
+ *        ./algorithm-projectcode.out time       실행 시간 (CSV, 약 1분)
  *
  * 입력 데이터: 곡 번호 0..n-1 (프로그램이 직접 생성, 외부 데이터 없음)
  */
